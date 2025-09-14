@@ -1,0 +1,12 @@
+const {signUp,signIn, generateRoadmap,updateChecklist, getRoadmap, createTodos, deleteRoadmap, getTodos, deleteTodos} = require("../controllers/user")
+const router = require("express").Router()
+router.post("/signup",signUp)
+router.post("/login",signIn)
+router.post("/generate",generateRoadmap)
+router.post("/getroadmap",getRoadmap)
+router.post("/updatechecklist",updateChecklist)
+router.post("/createtodo",createTodos)
+router.delete("/deleteroadmap",deleteRoadmap)
+router.get("/getTodo",getTodos)
+router.delete("/deletetodo",deleteTodos)
+module.exports = router
